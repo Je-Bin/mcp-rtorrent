@@ -1,0 +1,36 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.je-bin/mcp-rtorrent",
+  "description": "MCP server for rtorrent and rtorrent-rss (rtbit): list torrents, read stats, peers and files, pause and resume, and add magnets.",
+  "repository": {
+    "url": "https://github.com/Je-Bin/mcp-rtorrent",
+    "source": "github"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "pypi",
+      "identifier": "mcp-rtorrent",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "RTBIT_URL",
+          "description": "Base URL of the rtorrent/rtbit HTTP API.",
+          "isRequired": false,
+          "isSecret": false,
+          "format": "string"
+        },
+        {
+          "name": "RTBIT_API_KEY",
+          "description": "API key used to authenticate against the rtorrent/rtbit API.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        }
+      ]
+    }
+  ]
+}

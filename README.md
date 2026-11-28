@@ -1,4 +1,19 @@
 # mcp-rtorrent
+<!-- mcp-name: io.github.je-bin/mcp-rtorrent -->
+
+## Publishing to the MCP Registry
+
+This server is registered as `io.github.je-bin/mcp-rtorrent` in the [MCP Registry](https://registry.modelcontextprotocol.io/).
+`server.json` holds the registry metadata, and the `mcp-name` marker above is what the registry
+checks to prove ownership of the published package.
+
+To publish a new version:
+
+1. Create the package on [PyPI](https://pypi.org) and configure *Trusted Publishing* for this
+   repository and the `publish-mcp.yml` workflow.
+2. Bump the version in `pyproject.toml` (or `server.json`) and tag the release (`git tag vX.Y.Z`).
+3. Push the tag: the workflow publishes to PyPI and then to the MCP Registry.
+
 
 An [MCP](https://modelcontextprotocol.io) (Model Context Protocol) server that exposes an
 [rtbit](https://github.com/amousa/rusttorrent) client — the Rust BitTorrent client used in my
